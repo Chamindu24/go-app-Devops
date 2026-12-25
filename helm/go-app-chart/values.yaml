@@ -8,7 +8,7 @@ image:
   repository: chamindu24/go-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "51785303744"
+  tag: "51786448976"
 
 ingress:
   enabled: false
