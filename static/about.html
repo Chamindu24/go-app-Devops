@@ -1,90 +1,214 @@
-<Docktype html>
-<html>
-    <head>
-        <title>About</title>
-        <style>
-            body {
-                margin: 0;
-                padding: 0;
-            }
+<!DOCTYPE html>
+<html lang="en">
 
-            header {
-                background-color: #333;
-                color: #fff;
-                padding: 10px 0;
-                text-align: center;
-            }
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            nav ul {
-                list-style-type: none;
-                padding: 0;
-            }
+    <title>About | Chamindu Sathsara</title>
 
-            nav ul li {
-                display: inline;
-                margin-right: 10px;
-            }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-            nav ul li a {
-                color: #fff;
-                text-decoration: none;
-            }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #333;
+        }
 
-            main {
-                padding: 20px;
-            }
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 18px 0;
+            text-align: center;
+        }
 
-            section {
-                margin-bottom: 20px;
-            }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 12px 0 0;
+        }
 
-            footer {
-                background-color: #333;
-                color: #fff;
-                text-align: center;
-                padding: 10px 0;
-                position: fixed;
-                bottom: 0;
-                width: 100%;
-            }
-        </style>
-    </head>
-    <body>
-        <header>
-            <nav>
-                <ul>
-                    <li><a href="home">Home</a></li>
-                    <li><a href="about">About</a></li>
-                    <li><a href="contact">Contact</a></li>
-                    <li><a href="courses">Courses</a></li>
-                </ul>
-            </nav>
-        </header>
+        nav ul li {
+            display: inline-block;
+            margin: 5px 12px;
+        }
 
-        <main>
-            <section>
-                <h1>About the Author</h1>
-                <p>Hi Everyone, My name is Abhishek and welcome to my channel :)</p>
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
 
-                    <p>    I am an opensource enthusiast and a great believer in sharing knowledge. </p>
-                        <p>  I have my footprints in popular opensource projects like Argo CD, Argo CD Operator, Argo Rollouts Manager, GitOps Operator, F5 Ingress Controller, Nginx Ingress Controller by Nginx and others. </p>
-                    
-                            <p> Apart from working with Red Hat as a GitOps product lead, I also hold below positions in OpenSource communities</p>
-                                <p>  - Maintainer of Argo CD Operator</p>
-                                    <p> - Creator of Argo Rollouts Manager</p>
-                                        <p> - Maintainer of RedHat Developer (GitOps operator)</p>
-                                            <p> - Member of Argo Project</p>
-                                                <p> - Member of Argo SIG Security</p>
-                    
-                                                    <p> If you want to learn complete devops for free with practical projects, checkout the playlist</p>
-                                                        <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa"> Playlists</a></p>
-                    
-                                                            <p> Please subscribe to the channel to keep learning and growing together. Thanks :)</p>
-            </section>
-        </main>
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
 
-        <footer>
-            <p>&copy; Abhishek.Veeramalla</p>
-        </footer>
-    </body>
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px 60px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        h1, h2 {
+            color: #0f172a;
+        }
+
+        .profile-section {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #0d9488;
+        }
+
+        .portfolio-link {
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .portfolio-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>About Me</h1>
+        <p>Chamindu Sathsara | Computer Science and Engineering</p>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="courses.html">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="profile-section">
+            <h1>Hi, I'm Chamindu Sathsara</h1>
+
+            <p>
+                I'm a Computer Science and Engineering undergraduate
+                at the University of Moratuwa, Sri Lanka, with an interest
+                in software development and modern computing technologies.
+            </p>
+
+            <p>
+                I enjoy developing software applications, designing
+                backend services and exploring how different components
+                of a software system work together.
+            </p>
+
+            <p>
+                My technical interests include backend engineering,
+                distributed systems, databases, cloud computing
+                and DevOps practices.
+            </p>
+        </section>
+
+        <section>
+            <h2>Technical Background</h2>
+
+            <p>
+                Through academic work and personal projects,
+                I have explored different areas of software engineering,
+                including:
+            </p>
+
+            <ul>
+                <li>Backend development and REST API design</li>
+                <li>Node.js, Express and Go</li>
+                <li>PostgreSQL and database design</li>
+                <li>Web application development</li>
+                <li>Git and GitHub version control</li>
+                <li>Software architecture and distributed systems</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Exploring DevOps</h2>
+
+            <p>
+                I'm currently expanding my knowledge of DevOps
+                and infrastructure engineering.
+            </p>
+
+            <p>
+                I'm particularly interested in Linux, Docker,
+                Kubernetes, CI/CD pipelines, Terraform,
+                cloud platforms and infrastructure automation.
+            </p>
+
+            <p>
+                I believe understanding both software development
+                and deployment processes is important for building
+                reliable and maintainable applications.
+            </p>
+        </section>
+
+        <section>
+            <h2>Open Source and Continuous Learning</h2>
+
+            <p>
+                I enjoy learning new technologies, working on practical
+                projects and improving my problem-solving skills.
+                This website is one of my learning projects, where
+                I explore version control, automated deployment
+                and CI/CD workflows.
+            </p>
+        </section>
+
+        <section>
+            <h2>Explore My Portfolio</h2>
+
+            <p>
+                You can find more information about my projects,
+                skills and background on my personal portfolio.
+            </p>
+
+            <a class="portfolio-link"
+               href="https://chamindusathsara.netlify.app/"
+               target="_blank">
+                View My Personal Portfolio
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chamindu Sathsara. All Rights Reserved.</p>
+
+        <a href="https://chamindusathsara.netlify.app/" target="_blank">
+            Personal Portfolio
+        </a>
+    </footer>
+
+</body>
 </html>

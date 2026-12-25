@@ -1,68 +1,176 @@
-<Doctype html>
-<html>
-    <head>
-        <title>Contact</title>
-        <style>
-            body {
-                margin: 0;
-                padding: 0;
-            }
+<!DOCTYPE html>
+<html lang="en">
 
-            header {
-                background-color: #333;
-                color: #fff;
-                padding: 10px 0;
-                text-align: center;
-            }
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-            nav ul {
-                list-style-type: none;
-                padding: 0;
-            }
+    <title>Contact | Chamindu Sathsara</title>
 
-            nav ul li {
-                display: inline;
-                margin-right: 10px;
-            }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-            nav ul li a {
-                color: #fff;
-                text-decoration: none;
-            }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #333;
+        }
 
-            main {
-                padding: 20px;
-            }
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 18px 0;
+            text-align: center;
+        }
 
-            section {
-                margin-bottom: 20px;
-            }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 12px 0 0;
+        }
 
-            footer {
-                background-color: #333;
-                color: #fff;
-                text-align: center;
-                padding: 10px 0;
-                position: fixed;
-                bottom: 0;
-                width: 100%;
-            }
-        </style>
-    </head>
-    <body>
-        <header>
-            <nav>
-                <ul>
-                    <li><a href="home">Home</a></li>
-                    <li><a href="about">About</a></li>
-                    <li><a href="contact">Contact</a></li>
-                    <li><a href="courses">Courses</a></li>
-                </ul>
-            </nav>
-        </header>
+        nav ul li {
+            display: inline-block;
+            margin: 5px 12px;
+        }
 
-        <main>
-            <section>
-                <h1>Contact Us</h1>
-                <p>For any doubts while learning, Join our Members only exclusive slack channel</p>
-                <a href="https://www.youtube.com/abhishekVeeramalla/join">Join Slack</a>
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px 20px 60px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        h1, h2 {
+            color: #0f172a;
+        }
+
+        .contact-card {
+            background-color: #fff;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 6px;
+            border-left: 4px solid #0d9488;
+        }
+
+        .contact-card a {
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Get in Touch</h1>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="courses.html">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h1>Contact Me</h1>
+
+            <p>
+                Thank you for visiting my website.
+                I'm interested in connecting with people who share
+                an interest in software engineering, backend development,
+                DevOps and modern technologies.
+            </p>
+
+            <p>
+                Feel free to visit my portfolio to learn more about
+                my projects, technical background and professional interests.
+            </p>
+        </section>
+
+        <section>
+            <h2>Connect With Me</h2>
+
+            <div class="contact-card">
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    Explore my projects, skills and background.
+                </p>
+
+                <a href="https://chamindusathsara.netlify.app/"
+                   target="_blank">
+                    chamindusathsara.netlify.app
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <h3>Professional Interests</h3>
+
+                <p>
+                    Software Engineering, Backend Development,
+                    Cloud Computing, DevOps and Infrastructure Automation.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Let's Connect</h2>
+
+            <p>
+                I'm always interested in learning, sharing knowledge
+                and exploring new technologies.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chamindu Sathsara. All Rights Reserved.</p>
+
+        <a href="https://chamindusathsara.netlify.app/" target="_blank">
+            Visit My Portfolio
+        </a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+# Kubernetes API version used for Ingress resources
+apiVersion: networking.k8s.io/v1
+
+# Defines the type of Kubernetes resource
+kind: Ingress
+
+# Metadata provides information to identify the Ingress
+metadata:
+  # Name of this Ingress resource
+  name: go-app
+
+  # Additional configuration for the Ingress Controller
+  annotations:
+    # Rewrites incoming request URLs to /
+    # Example: /api/users becomes /
+    nginx.ingress.kubernetes.io/rewrite-target: /
+
+# Ingress routing configuration
+spec:
+  # Specifies which Ingress Controller should handle this resource
+  ingressClassName: nginx
+
+  # Defines the routing rules for incoming HTTP requests
+  rules:
+    # Domain name used to access the application
+    - host: go-app.local
+
+      # HTTP routing configuration
+      http:
+        paths:
+          # URL path that should match incoming requests
+          - path: /
+
+            # Prefix matches this path and its subpaths
+            pathType: Prefix
+
+            # Defines where matching requests should be forwarded
+            backend:
+              service:
+                # Kubernetes Service receiving the traffic
+                name: go-app
+
+                # Port exposed by that Service
+                port:
+                  number: 80

@@ -1,0 +1,47 @@
+# Kubernetes API version used for Deployment resources
+apiVersion: apps/v1
+
+# Defines the type of Kubernetes resource
+kind: Deployment
+
+# Metadata provides information to identify the Deployment
+metadata:
+  # Name of this Deployment
+  name: go-app
+
+  # Labels used to identify and organise this Deployment
+  labels:
+    app: go-app
+
+# Deployment configuration
+spec:
+  # Number of application Pod replicas Kubernetes should maintain
+  replicas: 1
+
+  # Defines which Pods this Deployment manages
+  selector:
+    matchLabels:
+      app: go-app
+
+  # Template used to create new Pods
+  template:
+    # Metadata for the Pods created by this Deployment
+    metadata:
+      # Labels assigned to each created Pod
+      labels:
+        app: go-app
+
+    # Specification of the Pod
+    spec:
+      # List of containers running inside the Pod
+      containers:
+        # Configuration for the Go application container
+        - name: go-app
+
+          # Docker image pulled from Docker Hub
+          image: chamindu24/go-app:{{ .Values.image.tag }}
+
+          # Ports exposed by the container
+          ports:
+            # Go application listens on port 8080
+            - containerPort: 8080

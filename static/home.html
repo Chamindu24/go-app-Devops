@@ -1,32 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+
+    <title>Home | Chamindu Sathsara</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            background-color: #f8fafc;
+            color: #333;
         }
 
         header {
-            background-color: #333;
+            background-color: #1e293b;
             color: #fff;
-            padding: 10px 0;
+            padding: 18px 0;
             text-align: center;
         }
 
         nav ul {
             list-style-type: none;
             padding: 0;
+            margin: 12px 0 0;
         }
 
         nav ul li {
-            display: inline;
-            margin-right: 10px;
+            display: inline-block;
+            margin: 5px 12px;
         }
 
         nav ul li a {
@@ -34,58 +44,155 @@
             text-decoration: none;
         }
 
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
         main {
-            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px 60px;
         }
 
         section {
-            margin-bottom: 20px;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        h1, h2 {
+            color: #0f172a;
+        }
+
+        .portfolio-link {
+            display: inline-block;
+            background-color: #0d9488;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .portfolio-link:hover {
+            background-color: #0f766e;
         }
 
         footer {
-            background-color: #333;
+            background-color: #1e293b;
             color: #fff;
             text-align: center;
-            padding: 10px 0;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
+            padding: 15px;
         }
-    </style>    
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
+        <h1>Chamindu Sathsara</h1>
+        <p>Software Engineering | Backend Development | DevOps</p>
+
         <nav>
             <ul>
-                <li><a href="home">Home</a></li>
-                <li><a href="about">About</a></li>
-                <li><a href="contact">Contact</a></li>
-                <li><a href="courses">Courses</a></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="courses.html">Courses</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+
         <section>
-            <h1>Learn DevOps from Basics</h1>
-            <p>The main purpose of this website is to guide people on how to learn DevOps 
-                from basics for Free. We will provide you with the best resources to learn.
+            <h1>Welcome to My Website</h1>
+
+            <p>
+                Hi, I'm Chamindu Sathsara, a Computer Science and Engineering
+                undergraduate at the University of Moratuwa, Sri Lanka.
+            </p>
+
+            <p>
+                I am interested in building reliable software applications,
+                developing backend systems and exploring modern technologies.
+                I enjoy learning how software systems work and finding
+                better ways to develop and deploy applications.
+            </p>
+
+            <p>
+                Currently, I am expanding my knowledge in DevOps, cloud
+                computing, infrastructure automation and continuous
+                integration and continuous delivery (CI/CD).
             </p>
         </section>
 
         <section>
-            <h2>Overview</h2>
-            <p> Zero to Hero courses on all DevOps tools and popular Cloud(AWS and Azure) platform</p>
+            <h2>My Technical Interests</h2>
+
+            <ul>
+                <li>Backend Development and REST APIs</li>
+                <li>Software Engineering and Distributed Systems</li>
+                <li>Docker and Containerization</li>
+                <li>CI/CD and Automation</li>
+                <li>Cloud Computing and Infrastructure</li>
+                <li>Linux and Networking</li>
+            </ul>
         </section>
 
         <section>
-            <h2>Courses Offered</h2>
-            <p>Please look at the <a href="courses">courses</a> section.</p>  
+            <h2>My Learning Journey</h2>
+
+            <p>
+                This website is part of my practical learning journey.
+                I use it to explore software deployment workflows,
+                version control, automated builds and CI/CD pipelines.
+            </p>
+
+            <p>
+                My objective is to understand how applications move
+                from source code to production environments using
+                modern DevOps practices.
+            </p>
         </section>
+
+        <section>
+            <h2>Explore My Work</h2>
+
+            <p>
+                Visit my portfolio to learn more about my background,
+                technical skills and software development projects.
+            </p>
+
+            <a class="portfolio-link"
+               href="https://chamindusathsara.netlify.app/"
+               target="_blank">
+                Visit My Portfolio
+            </a>
+        </section>
+
+        <section>
+            <h2>Learning Resources</h2>
+
+            <p>
+                Interested in learning DevOps and cloud technologies?
+                Explore the <a href="courses.html">Courses</a> section
+                for useful tutorials and resources.
+            </p>
+        </section>
+
     </main>
 
     <footer>
-        <p>&copy; Abhishek.Veeramalla</p>
+        <p>&copy; 2026 Chamindu Sathsara. All Rights Reserved.</p>
+
+        <a href="https://chamindusathsara.netlify.app/" target="_blank">
+            Personal Portfolio
+        </a>
     </footer>
+
 </body>
 </html>

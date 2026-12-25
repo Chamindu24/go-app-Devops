@@ -1,0 +1,4 @@
+chamindusathsara@Chamindus-MacBook-Pro go-web-app % docker build -t Chamindu24/go-app:v1 .
+
+chamindusathsara@Chamindus-MacBook-Pro go-web-app % docker run -p 8080:8080 -it Chamindu24/go-app:v1
+

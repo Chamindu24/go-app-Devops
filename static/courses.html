@@ -1,92 +1,206 @@
-<DocType html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Learning Resources | Chamindu Sathsara</title>
 
-<html>
-    <head>
-        <title>Learn DevOps from Basics</title>
-        <style>
-            body {
-                margin: 0;
-                padding: 0;
-            }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-            header {
-                background-color: #333;
-                color: #fff;
-                padding: 10px 0;
-                text-align: center;
-            }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #333;
+        }
 
-            nav ul {
-                list-style-type: none;
-                padding: 0;
-            }
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 18px 0;
+            text-align: center;
+        }
 
-            nav ul li {
-                display: inline;
-                margin-right: 10px;
-            }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0 0;
+        }
 
-            nav ul li a {
-                color: #fff;
-                text-decoration: none;
-            }
+        nav ul li {
+            display: inline-block;
+            margin: 5px 12px;
+        }
 
-            main {
-                padding: 20px;
-            }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
 
-            section {
-                margin-bottom: 20px;
-            }
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
 
-            footer {
-                background-color: #333;
-                color: #fff;
-                text-align: center;
-                padding: 10px 0;
-                position: fixed;
-                bottom: 0;
-                width: 100%;
-            }
-        </style>
-    </head>
-    <body>
-        <header>
-            <nav>
-                <ul>
-                    <li><a href="home">Home</a></li>
-                    <li><a href="about">About</a></li>
-                    <li><a href="contact">Contact</a></li>
-                    <li><a href="courses">Courses</a></li>
-                </ul>
-            </nav>
-        </header>
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px 60px;
+        }
 
-        <main>
-            <section>
-                <h1>Learn DevOps from Basics</h1>
-                <p>DevOps is a set of practices that combines software development (Dev) and IT operations (Ops)</p>
-                <p>It aims to shorten the systems development life cycle and provide continuous delivery with high software quality. DevOps is complementary with Agile software development; several DevOps aspects came from Agile methodology</p>    
+        section {
+            margin-bottom: 30px;
+        }
 
-                <h2>Main Tutorials</h2>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa">DevOps Zero to Hero</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvLNOxX0RfndiYSt1Le9azze">AWS Zero to Hero</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIcxgCUyBHVOcWs0Krjx9xR">Azure Zero to Hero</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvI0O4PeKVV1-yJoX2AqIWuf">Terraform Zero to Hero</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKwTyYNJCUwGPvql0TrsPgv">Python Zero to Hero</a></p>
+        h1, h2 {
+            color: #0f172a;
+        }
 
-                <h2>Additional Tutorials</h2>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKv4MFW35XRskZbQbrt6ep-">Networking Fundamentals</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvLxd5nmtmORCmhD5jkrNbuE">Ansible Zero to Hero</a></p>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKu7OZpgj1-MzJFqZ8RBp6f">GitOps Zero to Hero</a></p>
+        .resource {
+            background-color: #fff;
+            padding: 15px 20px;
+            margin: 12px 0;
+            border-radius: 6px;
+            border-left: 4px solid #0d9488;
+        }
 
-                <h2>Troubleshooting Tutorials</h2>
-                <p><a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIrFBI1farpLS_OSUBXJMLX">Troubleshooting Kubernetes</a></p>
-            </section>
-        </main>
+        .resource a {
+            color: #0d9488;
+            text-decoration: none;
+            font-weight: bold;
+        }
 
-        <footer>
-            <p>&copy; Abhishek.Veeramalla</p>
-        </footer>
-    </body>
+        .resource a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DevOps Learning Resources</h1>
+
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="courses.html">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h1>Learn DevOps from Basics</h1>
+
+            <p>
+                Welcome to my DevOps learning resource page.
+                This page contains useful tutorials and learning materials
+                for anyone interested in software development, automation,
+                cloud computing and infrastructure engineering.
+            </p>
+
+            <p>
+                My goal is to continuously improve my technical knowledge
+                and explore how modern applications are developed,
+                deployed, monitored and maintained.
+            </p>
+        </section>
+
+        <section>
+            <h2>Main Tutorials</h2>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa" target="_blank">
+                    DevOps Zero to Hero
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvLNOxX0RfndiYSt1Le9azze" target="_blank">
+                    AWS Zero to Hero
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIcxgCUyBHVOcWs0Krjx9xR" target="_blank">
+                    Azure Zero to Hero
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvI0O4PeKVV1-yJoX2AqIWuf" target="_blank">
+                    Terraform Zero to Hero
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKwTyYNJCUwGPvql0TrsPgv" target="_blank">
+                    Python Zero to Hero
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Additional Tutorials</h2>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKv4MFW35XRskZbQbrt6ep-" target="_blank">
+                    Networking Fundamentals
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvLxd5nmtmORCmhD5jkrNbuE" target="_blank">
+                    Ansible Zero to Hero
+                </a>
+            </div>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvKu7OZpgj1-MzJFqZ8RBp6f" target="_blank">
+                    GitOps Zero to Hero
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Troubleshooting Tutorials</h2>
+
+            <div class="resource">
+                <a href="https://www.youtube.com/playlist?list=PLdpzxOOAlwvIrFBI1farpLS_OSUBXJMLX" target="_blank">
+                    Troubleshooting Kubernetes
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chamindu Sathsara | DevOps Learning Journey</p>
+        <p>
+            <a href="https://chamindusathsara.netlify.app/" target="_blank">
+                Visit My Portfolio
+            </a>
+        </p>
+    </footer>
+
+</body>
 </html>

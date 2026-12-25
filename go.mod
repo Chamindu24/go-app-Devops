@@ -1,3 +1,3 @@
-module github.com/iam-veeramalla/go-web-app
+module github.com/Chamindu24/go-app
 
 go 1.22.5
