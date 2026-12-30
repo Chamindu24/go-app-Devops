@@ -1,96 +1,133 @@
 
+# Workflow name displayed in GitHub Actions
 name: CI
 
+# Trigger workflow when code is pushed to the main branch
 on:
   push:
     branches:
       - main
+
+    # Do not trigger CI when only these files change
     paths-ignore:
       - 'README.md'
       - 'helm/**'
+      - 'screenshots/**'
 
+# Give the workflow permission to push changes to the repository
 permissions:
   contents: write
 
 jobs:
+
+  # JOB 1: Build the Go application and run tests
   build:
+    # Run this job on a fresh Ubuntu virtual machine
     runs-on: ubuntu-latest
 
     steps:
+      # Download the repository source code
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      # Install the required Go version
       - name: Set up Go
         uses: actions/setup-go@v6
         with:
           go-version: '1.22.5'
 
+      # Compile the Go application
+      # -o go-app specifies the output executable name
       - name: Build the Go application
         run: go build -o go-app .
 
+      # Run all Go tests in the project
       - name: Run tests
         run: go test ./...
 
+  # JOB 2: Check code quality using golangci-lint
   code-quality:
     runs-on: ubuntu-latest
 
     steps:
+      # Download repository source code
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      # Install Go
       - name: Set up Go
         uses: actions/setup-go@v6
         with:
           go-version: '1.22.5'
 
+      # Analyse Go code for potential issues and coding problems
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v9
         with:
           version: v2.16
 
+  # JOB 3: Build the Docker image and push it to Docker Hub
   push:
-    runs-on: ubuntu-latest
-
+    # Run only after BOTH build and code-quality jobs succeed
     needs: [build, code-quality]
 
+    runs-on: ubuntu-latest
+
     steps:
+      # Download repository source code
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      # Set up Docker Buildx for advanced Docker image building
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
+      # Authenticate with Docker Hub using GitHub Secrets
       - name: Login to DockerHub
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
+      # Build the Docker image and push it to Docker Hub
       - name: Build and Push Docker Image
         uses: docker/build-push-action@v6
         with:
           context: .
           file: ./Dockerfile
           push: true
+
+          # Use GitHub run ID as a unique Docker image tag
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/go-app:${{ github.run_id }}
 
+  # JOB 4: Update the Docker image tag in the Helm chart
   update-newtag-in-helm-chart:
-    runs-on: ubuntu-latest
-
+    # Run only after the Docker image has been pushed successfully
     needs: push
 
+    runs-on: ubuntu-latest
+
     steps:
+      # Download repository source code
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      # Replace the old image tag in Helm values.yaml
       - name: Update tag in Helm chart
         run: |
           sed -i 's/tag: .*/tag: "${{ github.run_id }}"/' helm/go-app-chart/values.yaml
 
+      # Commit and push the updated Helm chart to GitHub
       - name: Commit and push changes
         run: |
           git config --global user.email "166353817+Chamindu24@users.noreply.github.com"
           git config --global user.name "Chamindu24"
+
+          # Stage the updated Helm values file
           git add helm/go-app-chart/values.yaml
+
+          # Create a commit containing the new image tag
           git commit -m "Update tag in Helm chart"
+
+          # Push the commit to the main branch
           git push origin HEAD:main

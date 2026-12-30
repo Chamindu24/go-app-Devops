@@ -84,6 +84,33 @@ module "eks" {
 
 
   # ==================================================
+  # EKS ADD-ONS
+  # ==================================================
+
+  addons = {
+    vpc-cni = {
+      most_recent                 = true
+      before_compute              = true
+      resolve_conflicts_on_create = "OVERWRITE"
+      resolve_conflicts_on_update = "OVERWRITE"
+    }
+
+    coredns = {
+      most_recent = true
+    }
+
+    kube-proxy = {
+      most_recent = true
+    }
+
+    eks-pod-identity-agent = {
+      most_recent    = true
+      before_compute = true
+    }
+  }
+
+
+  # ==================================================
   # MANAGED NODE GROUP
   # ==================================================
 
